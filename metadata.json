@@ -1,0 +1,7 @@
+{
+  "name": "NaviAR - WebAR Indoor Navigation",
+  "description": "A customizable WebAR indoor navigation system using image markers for localization and graph-based pathfinding.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
